@@ -26,6 +26,8 @@ knowledge easier to understand.
 | <a href="https://text.surf"><img src='https://text.surf/view/logo.svg' height="32"></a> | Read ancient texts in their languages. |
 |                            [`word.surf`](https://word.surf)                             | **WordSurf: World Languages**          |
 |   <a href="https://word.surf"><img src='https://word.surf/word.svg' height="32"></a>    | Explore the languages of the world.    |
+|                            [`fate.surf`](https://fate.surf)                             | **FateSurf: The Fate Language**        |
+|   <a href="https://fate.surf"><img src='https://fate.surf/fate.svg' height="32"></a>    | Guides, compiler, and package registry.|
 
 ## Projects
 
@@ -33,8 +35,10 @@ knowledge easier to understand.
 | :-------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------- |
 |                                                  [`vibe`](https://github.com/cluesurf/vibe)                                                   | **Vibe: Valenced Information as Base Experience**  |
 |   <a href="https://github.com/cluesurf/vibe"><img src='https://github.com/cluesurf/vibe/blob/make/view/mark8.svg?raw=true' height="32"></a>   | A physics built from discrete geometry. |
-|                                                  [`term`](https://github.com/cluesurf/term)                                                   | **Term: Typed Expressions for Reliable Models**  |
-|   <a href="https://github.com/cluesurf/term"><img src='https://github.com/cluesurf/term/blob/make/view/term.svg?raw=true' height="32"></a>    | A reactive compiler built on Tree.      |
+|                                                  [`fate`](https://github.com/cluesurf/fate)                                                   | **Fate: Multi-Target Verified Programming Language**  |
+|   <a href="https://github.com/cluesurf/fate"><img src='https://github.com/cluesurf/fate/blob/make/view/fate.svg?raw=true' height="32"></a>    | Portable compiler with opt-in Lean 4 proofs. |
+|                                                  [`tool`](https://github.com/cluesurf/tool)                                                   | **Tool: Companion Libraries and Framework for Fate**  |
+|   <a href="https://github.com/cluesurf/tool"><img src='https://github.com/cluesurf/fate/blob/make/view/fate.svg?raw=true' height="32"></a>    | Web, database, storage, and security libraries. |
 |                                                  [`tone`](https://github.com/cluesurf/tone)                                                   | **Tone: Triadic Orthography for Natural Expression**  |
 |   <a href="https://github.com/cluesurf/tone"><img src='https://github.com/cluesurf/tone/blob/make/view/tone.svg?raw=true' height="32"></a>    | A writing system for all languages.     |
 |                                                  [`tune`](https://github.com/cluesurf/tune)                                                   | **Tune: Tokenized Universe for Navigating Experience**  |
@@ -56,8 +60,8 @@ Working on a base language called
 [**Tree**](https://github.com/cluesurf/tree). It's like JSON or YAML,
 but simpler and more readable.
 
-From Tree, compile into native code using
-[**Term**](https://github.com/cluesurf/term).
+Build portable, verified software across native binaries, Rust, TypeScript, Swift, Kotlin, and GPU shaders with
+[**Fate**](https://github.com/cluesurf/fate) and [**Tool**](https://github.com/cluesurf/tool).
 
 ## Language Projects
 
